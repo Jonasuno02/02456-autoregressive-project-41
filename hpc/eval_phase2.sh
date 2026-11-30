@@ -22,23 +22,23 @@
 
 source hpc/env.sh
 
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda5_family0 --fold
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10_family0 --fold
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda50_family0 --fold   
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda100_family0 --fold   
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda1000_family0 --fold   
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10000_family0 --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda5_family0.csv --fold
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10_family0.csv --fold
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda50_family0.csv --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda100_family0.csv --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda1000_family0.csv --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10000_family0.csv --fold   
 
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda5_family1 --fold   
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10_family1 --fold   
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda50_family1 --fold   
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda100_family1 --fold   
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda1000_family1 --fold   
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10000_family1 --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda5_family1.csv --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10_family1.csv --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda50_family1.csv --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda100_family1.csv --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda1000_family1.csv --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10000_family1.csv --fold   
 
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda5_family2 --fold   
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10_family2 --fold   
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda50_family2 --fold   
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda100_family2 --fold   
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda1000_family2 --fold   
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10000_family2 --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda5_family2.csv --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10_family2.csv --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda50_family2.csv --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda100_family2.csv --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda1000_family2.csv --fold   
+uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10000_family2.csv --fold   
