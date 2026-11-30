@@ -3,7 +3,7 @@
 #BSUB -J eval
 #BSUB -n 4
 #BSUB -gpu "num=1:mode=exclusive_process"
-#BSUB -W 0:30
+#BSUB -W 1:30
 #BSUB -R "rusage[mem=8GB]"
 #BSUB -o hpc/logs/eval.out
 #BSUB -e hpc/logs/eval.err
@@ -22,9 +22,9 @@
 
 source hpc/env.sh
 
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda5_family0.csv --fold
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10_family0.csv --fold
-uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda50_family0.csv --fold   
+###uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda5_family0.csv --fold
+###uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10_family0.csv --fold
+###uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda50_family0.csv --fold   
 uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda100_family0.csv --fold   
 uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda1000_family0.csv --fold   
 uv run --group eval python eval/eval.py --samples results/sequences/generated_sequences_phase2guided_lambda10000_family0.csv --fold   
